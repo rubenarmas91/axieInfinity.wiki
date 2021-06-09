@@ -1,0 +1,1 @@
+La idea acá es tirar data del gameplay
