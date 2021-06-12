@@ -6,6 +6,8 @@
 
 [Axie Gene Explorer](https://freakitties.github.io/axie/jeans.html) Búsqueda de Genes
 
+[Fees de Transferencia](https://axie.live/)
+
 
 # Extensiones
 [Freak Axies Extensions](https://chrome.google.com/webstore/detail/freaks-axie-extension/copjnifcecdedocejpaapepagaodgpbh) Extensión de Chrome para visualizar los genes dominantes y recesivos.
